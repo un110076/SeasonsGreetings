@@ -7,13 +7,13 @@ int main() {
   using namespace std;
   using namespace std::chrono;
   // increase to compare run times of various approaches
-  const int N=240101; // e.g., YYMMDD
+  const int N=250101; // e.g., YYMMDD
   // code to be executed in integer arithmetic
   using T=char;
   // size of x yields squared number of Hessian entries
    T x[N];
   // pairs of custom input values distributed uniformly
-  T xv[]={72,97,112,112,121,32,50,48,50,52};
+  T xv[]={72,97,112,112,121,32,50,48,50,54};
   for (int i=0,j=0;i<N;++i) {
     if ((!(i%(N/5)))&&(j<10)) {
       x[i]=xv[j++];
