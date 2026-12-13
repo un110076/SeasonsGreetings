@@ -13,7 +13,7 @@ int main() {
   // size of x yields squared number of Hessian entries
    T x[N];
   // pairs of custom input values distributed uniformly
-  T xv[]={72,97,112,112,121,32,50,48,50,54};
+  T xv[]={72,97,112,112,121,32,50,48,50,55};
   for (int i=0,j=0;i<N;++i) {
     if ((!(i%(N/5)))&&(j<10)) {
       x[i]=xv[j++];

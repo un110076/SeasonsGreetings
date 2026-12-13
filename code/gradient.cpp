@@ -7,7 +7,7 @@ int main() {
   using namespace std;
   using namespace std::chrono;
   // increase to experience superior run time of adjoint
-  const int N=231224; // e.g., YYMMDD; required to be even
+  const int N=231224; // e.g., YYMMDD; required to be even and >=10
   // code to be executed in integer arithmetic
   using T=char;
   // size of x equal to size of gradient
@@ -15,7 +15,7 @@ int main() {
   // pairs of custom input values distributed uniformly
   T xv[]={101,77,114,114,32,121,109,88,115,97};
   for (int i=0,j=0;i<N;++i) {
-    if ((!(i%(N/5)))&&(j<10)) { 
+    if ((!(i%(2*(N/10))))&&(j<10)) { 
       x[i]=xv[j++];
       x[i+++1]=xv[j++];
     } else {
